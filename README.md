@@ -11,6 +11,42 @@
 
 ---
 
+## 🟢 Open to freelance projects
+
+I build and ship **full-stack web products** end to end: design, code, tests, deployment. If you need something like the project below for your business, [email me](mailto:agnivamukherjee8204@gmail.com?subject=Project%20enquiry) with two or three lines about what you need.
+
+| What I can build for you | Typical stack |
+| --- | --- |
+| **Custom CRM and lead-tracking dashboards**: pipeline board, follow-ups, assignment, reports | `React` `TypeScript` `Node.js` `MongoDB` |
+| **Full-stack web apps**: sign-up and roles, admin screens, CSV import/export, analytics | `React` `Express` `FastAPI` |
+| **AI assistants that work with your own data** and ask before they change anything | `Anthropic` or a built-in rule-based engine |
+| **Deploying and hardening** an app: CI, tests, security headers, accessibility checks | `GitHub Actions` `Vercel` `Render` `Docker` |
+
+---
+
+## ⭐ Featured project: GigFlow
+
+**A smart leads dashboard**: a working CRM you can open right now. [**Live demo →**](https://gig-flow-nu-one.vercel.app) · [Source code](https://github.com/agniva1803/GigFlow) · [API docs](https://gigflow-kn78.onrender.com/api-docs)
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://gig-flow-nu-one.vercel.app"><img src="https://raw.githubusercontent.com/agniva1803/GigFlow/main/docs/images/dashboard.png" alt="GigFlow dashboard"/></a></td>
+    <td width="50%"><a href="https://gig-flow-nu-one.vercel.app"><img src="https://raw.githubusercontent.com/agniva1803/GigFlow/main/docs/images/board-drag.png" alt="GigFlow drag-and-drop pipeline board"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/agniva1803/GigFlow/main/docs/images/score-lead.png" alt="Explainable lead score"/></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/agniva1803/GigFlow/main/docs/images/copilot-chat.png" alt="Copilot that asks before acting"/></td>
+  </tr>
+</table>
+
+- **Pipeline board** with drag-and-drop, configurable stages, lead assignment, follow-up reminders and an audit trail
+- **Explainable lead score**: every point is shown with its reason (a transparent rule set, not a black box)
+- **Copilot** that answers questions about your pipeline and **asks for approval before it changes anything**; works with no outside AI service
+- **Role-based access**, JWT sign-in, rate limiting, security headers, CSV import/export
+- **Quality you can check**: 548 backend and 67 browser tests, an accessibility scan at five screen widths, and a written [security review](https://github.com/agniva1803/GigFlow/blob/main/docs/SECURITY.md) and [honest list of limits](https://github.com/agniva1803/GigFlow/blob/main/docs/CLIENT_READINESS.md)
+
+---
+
 <img align="right" src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" width="200"/>
 
 ### 👨‍💻 About Me
@@ -20,7 +56,7 @@
 - 💸 Building **[SpendWise AI](https://github.com/agniva1803/SpendUse_AI)** — saved startups thousands in AI tool overspend
 - 🐧 Contributed to **[PenguinOS](https://github.com/Project-PenguinOS)** (2023–2025) — custom Android OS built on AOSPA
 - 🌱 Deep into **LLMs · Data Engineering · Distributed Systems**
-- 🎯 Targeting **SWE / Data Science / AI** roles at top tech & finance firms
+- 🎯 Open to **freelance projects** and **SWE / Data Science / AI** roles
 - 📬 **agnivamukherjee8204@gmail.com**
 
 <br clear="right"/>
