@@ -1,14 +1,13 @@
 name: Update profile widgets
 
-# Rebuilds the live widgets in the profile README:
-#   assets/skyline.svg, assets/stats.svg, assets/status.svg
+# Rebuilds every panel in the profile README (assets/*.svg).
 # No third-party service is involved: scripts/build-profile.mjs reads the GitHub API
 # and pings the deployed projects itself.
 on:
   schedule:
     - cron: "23 */6 * * *" # every 6 hours
   push:
-    branches: [main]
+    branches: [main, "feature/**"] # feature branches get real data before they are merged
     paths:
       - "scripts/build-profile.mjs"
       - ".github/workflows/profile.yml"
@@ -18,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-widgets
+  group: profile-widgets-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
@@ -41,10 +40,11 @@ jobs:
         run: node scripts/build-profile.mjs
 
       - name: Commit changes
+        if: always() # keep the status checks even if the GitHub API failed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/skyline.svg assets/stats.svg assets/status.svg data/status-history.json
+          git add assets data
           git commit -m "Update profile widgets [skip ci]" || exit 0
-          git pull --rebase origin main
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
