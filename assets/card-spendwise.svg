@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="236" viewBox="0 0 480 236" role="img" aria-label="SpendWise AI: AI spend auditor for startups">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1424"/><stop offset="1" stop-color="#181d33"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00E58B"/><stop offset="1" stop-color="#00E58B" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="479" height="235" rx="16" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.12"/>
+<rect x="0" y="0" width="480" height="5" rx="2.5" fill="url(#bar)"/>
+<circle cx="45" cy="42" r="17" fill="#00E58B" fill-opacity="0.16" stroke="#00E58B" stroke-opacity="0.6"/>
+<text x="45" y="48" text-anchor="middle" font-size="16" font-weight="700" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">S</text>
+<text x="72" y="40" font-size="19" font-weight="700" fill="#ffffff" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">SpendWise AI</text>
+<text x="72" y="59" font-size="12.5" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">AI spend auditor for startups</text>
+<text x="28" y="104" font-size="14" fill="#b7bfd6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Rule-based engine plus the Anthropic API finds overspend</text><text x="28" y="125" font-size="14" fill="#b7bfd6" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">across 8 AI tools. Built end to end in 7 days.</text>
+<rect x="28" y="168" width="66" height="24" rx="12" fill="#00E58B" fill-opacity="0.14" stroke="#00E58B" stroke-opacity="0.45"/><text x="61" y="184" text-anchor="middle" font-size="12" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Next.js</text><rect x="102" y="168" width="88" height="24" rx="12" fill="#00E58B" fill-opacity="0.14" stroke="#00E58B" stroke-opacity="0.45"/><text x="146" y="184" text-anchor="middle" font-size="12" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">TypeScript</text><rect x="198" y="168" width="81" height="24" rx="12" fill="#00E58B" fill-opacity="0.14" stroke="#00E58B" stroke-opacity="0.45"/><text x="238" y="184" text-anchor="middle" font-size="12" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Anthropic</text><rect x="286" y="168" width="58" height="24" rx="12" fill="#00E58B" fill-opacity="0.14" stroke="#00E58B" stroke-opacity="0.45"/><text x="316" y="184" text-anchor="middle" font-size="12" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Vercel</text>
+<text x="452" y="216" text-anchor="end" font-size="12.5" font-weight="600" fill="#00E58B" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Live demo  ↗</text>
+</svg>
