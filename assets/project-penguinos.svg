@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="96" viewBox="0 0 840 96" role="img" aria-label="PenguinOS, open source. Custom Android OS built on AOSPA, contributor 2023–2025. Java · Android · AOSP">
+<style>text{font-family:-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', Consolas, 'Roboto Mono', 'Liberation Mono', monospace}
+.up{transform-box:fill-box;transform-origin:50% 100%;animation:up .9s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{transform:scaleY(0)}}
+.rt{transform-box:fill-box;transform-origin:0 50%;animation:rt .9s cubic-bezier(.2,.8,.2,1) both}@keyframes rt{from{transform:scaleX(0)}}
+.in{animation:in .8s ease both}@keyframes in{from{opacity:0}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}@keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(2.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ping{display:none}}</style><defs><clipPath id="clip"><rect width="840" height="96" rx="12"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="840" height="96" fill="#0b0f16"/><text x="32" y="38" font-size="18" fill="#eef2f7" font-weight="700" text-anchor="start">PenguinOS</text><text x="32" y="60" font-size="13" fill="#a9b4c2" font-weight="400" text-anchor="start">Custom Android OS built on AOSPA, contributor 2023–2025</text><text x="32" y="80" font-size="12" fill="#7f8b9a" font-weight="400" text-anchor="start">Java · Android · AOSP</text><circle cx="565" cy="33" r="3.5" fill="none" stroke="#a9b4c2" stroke-width="1.6"/><text x="578" y="38" font-size="13.5" fill="#eef2f7" font-weight="600" text-anchor="start">Open source</text></g>
+<rect x=".5" y=".5" width="839" height="95" rx="12" fill="none" stroke="#222b38"/></svg>
