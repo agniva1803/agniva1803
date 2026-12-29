@@ -9,6 +9,12 @@
 [![Twitter](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AgnivaMukh23619)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/22714182/primakrr)
 
+<p align="center">
+  <a href="https://gig-flow-nu-one.vercel.app"><img src="https://img.shields.io/badge/▶_Try_the_live_demo-0284C7?style=for-the-badge" alt="Try the live GigFlow demo"/></a>
+  <a href="mailto:agnivamukherjee8204@gmail.com?subject=Project%20enquiry"><img src="https://img.shields.io/badge/✉_Hire_me_for_a_project-16A34A?style=for-the-badge" alt="Hire me for a project"/></a>
+  <a href="https://github.com/agniva1803/GigFlow"><img src="https://img.shields.io/badge/★_Star_GigFlow-24292F?style=for-the-badge&logo=github" alt="Star GigFlow on GitHub"/></a>
+</p>
+
 ---
 
 ## 🟢 Open to freelance projects
@@ -44,6 +50,12 @@ I build and ship **full-stack web products** end to end: design, code, tests, de
 - **Copilot** that answers questions about your pipeline and **asks for approval before it changes anything**; works with no outside AI service
 - **Role-based access**, JWT sign-in, rate limiting, security headers, CSV import/export
 - **Quality you can check**: 548 backend and 67 browser tests, an accessibility scan at five screen widths, and a written [security review](https://github.com/agniva1803/GigFlow/blob/main/docs/SECURITY.md) and [honest list of limits](https://github.com/agniva1803/GigFlow/blob/main/docs/CLIENT_READINESS.md)
+
+---
+
+## 🤝 Let's build together
+
+Found a bug, have an idea, or want to add a feature to [GigFlow](https://github.com/agniva1803/GigFlow)? [Open an issue](https://github.com/agniva1803/GigFlow/issues) or send a pull request. The repo has a full test suite and a written roadmap (`docs/ROADMAP.md`) of what is built and what is next. Building something similar and want a second pair of hands? [Email me](mailto:agnivamukherjee8204@gmail.com?subject=Let%27s%20collaborate).
 
 ---
 
