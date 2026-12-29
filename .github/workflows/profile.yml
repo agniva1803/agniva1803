@@ -1,0 +1,50 @@
+name: Update profile widgets
+
+# Rebuilds the live widgets in the profile README:
+#   assets/skyline.svg, assets/stats.svg, assets/status.svg
+# No third-party service is involved: scripts/build-profile.mjs reads the GitHub API
+# and pings the deployed projects itself.
+on:
+  schedule:
+    - cron: "23 */6 * * *" # every 6 hours
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build-profile.mjs"
+      - ".github/workflows/profile.yml"
+  workflow_dispatch: # Actions tab -> Update profile widgets -> Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-widgets
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build widgets
+        env:
+          # Optional: add a repository secret named PROFILE_TOKEN (a read-only token of yours)
+          # to include private-repo activity. Without it the built-in token is used and only
+          # public activity is counted.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node scripts/build-profile.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/skyline.svg assets/stats.svg assets/status.svg data/status-history.json
+          git commit -m "Update profile widgets [skip ci]" || exit 0
+          git pull --rebase origin main
+          git push
