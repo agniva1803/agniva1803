@@ -1,5 +1,7 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/hero-m.svg"/><img src="./assets/hero.svg" width="100%" alt="Agniva Mukherjee: software engineer, data scientist, AI builder. Each ring is a year, each tick a day of contributions."/></picture>
 
+<!--page--><!--/page-->
+
 <p align="center">
   <a href="https://www.linkedin.com/in/agniva-mukherjee-b2647b21a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://my-portfolio-lime-ten-66.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -20,7 +22,7 @@
 
 ## Projects
 
-Select a project to open it. Status comes from real checks, every 6 hours.
+Select a project to open it. Status comes from real checks, every hour.
 
 <a href="https://gig-flow-nu-one.vercel.app/"><picture><source media="(max-width: 600px)" srcset="./assets/project-gigflow-m.svg"/><img src="./assets/project-gigflow.svg" width="100%" alt="GigFlow: full-stack CRM, with live status"/></picture></a>
 <a href="https://audit-eta-sepia.vercel.app/"><picture><source media="(max-width: 600px)" srcset="./assets/project-spendwise-m.svg"/><img src="./assets/project-spendwise.svg" width="100%" alt="SpendWise AI: AI spend auditor, with live status"/></picture></a>
